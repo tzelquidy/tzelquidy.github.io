@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文趣雨阁_文人空间与雅集_东方生活美学品牌</title>
+<meta name="description" content="文趣雨阁是专注东方文人空间与雅集生活的品牌，提供听雨茶席、书房雅器、香道与节气雅集策划，让日常多一分文趣与从容。">
+<meta name="keywords" content="文趣雨阁,文人空间,雅集,东方生活美学,听雨茶席,书房雅器">
+<meta name="author" content="文趣雨阁">
+<meta property="og:title" content="文趣雨阁_文人空间与雅集_东方生活美学品牌">
+<meta property="og:description" content="文趣雨阁以听雨、品茶、书斋、香事为核心，打造可持续的东方文人生活体验。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a4d">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1f3a4d;
+  --ink-soft:#3c5a6e;
+  --moss:#5c7a5e;
+  --clay:#b07a55;
+  --paper:#f3f6f6;
+  --paper-2:#e7eef0;
+  --text:#1c2a33;
+  --muted:#5b6b75;
+  --line:#cfdbe0;
+  --accent:#c9a227;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,58,77,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-decoration:none}
+a:hover,a:focus{color:var(--clay)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:#c9a22733}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(243,246,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:700;letter-spacing:.14em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .seal{
+  width:2.05rem;height:2.05rem;border-radius:8px;
+  background:linear-gradient(140deg,var(--ink),var(--moss));
+  color:#f3f6f6;display:grid;place-items:center;font-size:.82rem;letter-spacing:0
+}
+.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;font-family:inherit
+}
+.nav-list{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--paper-2);color:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;color:#eef4f5;
+  background:
+    linear-gradient(180deg,rgba(20,38,50,.86),rgba(20,38,50,.72) 45%,rgba(20,38,50,.9)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.4rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.28em;color:#e8d9a8;
+  border:1px solid rgba(232,217,168,.45);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:700;letter-spacing:.04em
+}
+.hero p{color:#d6e2e7;margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#25231a;font-weight:700;box-shadow:0 8px 22px rgba(201,162,39,.28)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.36)}
+.btn-ghost{background:rgba(243,246,246,.08);color:#eef4f5;border-color:rgba(238,244,245,.45)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(243,246,246,.18)}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;font-size:.82rem;
+  background:linear-gradient(transparent,rgba(15,30,40,.85));color:#dfe9ed
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(238,244,245,.2)}
+.hero-stats strong{display:block;font-size:1.5rem;color:#e8d9a8;letter-spacing:.04em}
+.hero-stats span{font-size:.82rem;color:#bccdd4}
+
+/* sections */
+section{padding:clamp(2.6rem,7vw,4.6rem) 0}
+section:nth-of-type(even){background:var(--paper-2)}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.5rem,3.4vw,2.1rem);margin:.2rem 0 .6rem;letter-spacing:.05em;color:var(--ink)
+}
+.sec-head .eyebrow{font-size:.78rem;letter-spacing:.26em;color:var(--moss);text-transform:uppercase}
+.sec-head p{color:var(--muted);margin:0}
+h3{font-size:1.12rem;margin:.4rem 0 .5rem;color:var(--ink)}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.cols-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cols-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:#fbfdfd;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdd6}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.1em;padding:.18rem .6rem;border-radius:999px;
+  background:#e4edf0;color:var(--ink-soft);border:1px solid #cfe0e6
+}
+.meta{font-size:.78rem;color:#788b95;display:flex;gap:.9rem;flex-wrap:wrap;margin-top:auto}
+
+/* tools row */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search{flex:1 1 240px;display:flex;gap:.5rem}
+.search input{
+  flex:1;padding:.62rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fbfdfd;
+  font-family:inherit;font-size:.94rem;color:var(--text)
+}
+.search input:focus{outline:none;border-color:var(--moss);box-shadow:0 0 0 3px #5c7a5e33}
+.btn-small{padding:.55rem 1rem;font-size:.88rem;background:var(--ink);color:#f3f6f6;border-radius:999px;border:none;cursor:pointer;font-family:inherit}
+.btn-small:hover,.btn-small:focus{background:var(--ink-soft)}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdfd;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .18s
+}
+.chip:hover{border-color:var(--moss);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#f3f6f6;border-color:var(--ink)}
+.empty-hint{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none}
+.empty-hint.show{display:block}
+
+/* card actions */
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;padding:0 1.2rem 1.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fbfdfd;
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .18s
+}
+.act:hover{border-color:var(--moss);color:var(--ink)}
+.act[data-on="true"]{background:#eef4ef;border-color:var(--moss);color:#2f4a35;font-weight:700}
+.act-heart[data-on="true"]{background:#f7ecec;border-color:#c58a8a;color:#8a3a3a}
+
+/* process */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{
+  background:#fbfdfd;border:1px solid var(--line);border-left:4px solid var(--moss);
+  border-radius:12px;padding:1.1rem 1.2rem;position:relative
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:.78rem;letter-spacing:.14em;color:var(--clay);display:block;margin-bottom:.35rem
+}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--ink),#2c5065 55%,var(--moss));
+  color:#eef4f5;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center
+}
+.band h2{color:#f4f7f8;margin-top:0;font-size:clamp(1.4rem,3vw,1.9rem)}
+.band p{color:#cfe0e7;margin:.6rem 0 0}
+.band blockquote{margin:0;font-size:1.05rem;line-height:1.9;color:#e8d9a8;border-left:3px solid var(--accent);padding-left:1.1rem}
+.band cite{display:block;margin-top:.7rem;font-size:.85rem;color:#b9cdd6;font-style:normal}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fbfdfd;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:700
+}
+.faq-q::after{content:"＋";color:var(--clay);font-size:1.05rem;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{margin:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.contact-card{background:#fbfdfd;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.contact-card ul{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.5rem}
+.contact-card li{display:flex;gap:.6rem;font-size:.93rem;color:var(--muted)}
+.contact-card li b{color:var(--ink);font-weight:700;min-width:4.6rem}
+form{display:grid;gap:.8rem}
+label{font-size:.86rem;color:var(--ink-soft);display:block;margin-bottom:.25rem}
+input[type=text],input[type=email],textarea,select{
+  width:100%;padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;background:#fbfdfd;color:var(--text)
+}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--moss);box-shadow:0 0 0 3px #5c7a5e33}
+.form-note{font-size:.82rem;color:#6d808a}
+
+/* footer */
+footer{background:var(--ink);color:#c8d8df;padding:3rem 0 1.6rem;margin-top:.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#eef4f5;font-size:1rem;margin-bottom:.7rem;letter-spacing:.08em}
+footer a{color:#c8d8df;font-size:.9rem;display:block;padding:.18rem 0}
+footer a:hover,footer a:focus{color:#e8d9a8}
+.footer-bottom{
+  border-top:1px solid rgba(200,216,223,.18);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93a8b2
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16262f;color:#f1f6f7;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  transition:opacity .25s,transform .25s;z-index:150;box-shadow:0 10px 26px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,41,.55);display:none;place-items:center;z-index:160;padding:1rem
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fbfdfd;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 20px 50px rgba(0,0,0,.35);max-height:88vh;overflow:auto
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-close{float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1;font-family:inherit}
+.modal-close:hover{color:var(--ink)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--ink);color:#f1f6f7;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 8px 20px rgba(0,0,0,.25)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-bar{flex-wrap:wrap}
+  .nav-toggle{display:block;margin-left:auto}
+  .main-nav{width:100%;margin-left:0}
+  .nav-list{
+    display:none;flex-direction:column;gap:.1rem;padding:.6rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .2rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{bottom:.9rem;right:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="文趣雨阁首页">
+      <span class="seal" aria-hidden="true">雨</span>
+      <span>文趣雨阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav class="main-nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#series">雅器系列</a></li>
+        <li><a href="#ritual">四季雅集</a></li>
+        <li><a href="#notes">雨阁札记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">东方文人生活美学</span>
+        <h1>文趣雨阁：把一场春雨，安放进你的书房</h1>
+        <p>文趣雨阁以听雨、茶席、书斋、香事为线索，为都市人重建一处可以慢下来的文人空间。我们相信，生活的趣味并不在远方，而在檐下的一声雨、案上的一盏茶，以及愿意停下来的那一刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览雅器系列</a>
+          <a class="btn btn-ghost" href="#ritual">查看四季雅集</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 载</strong><span>专注文人空间与雅集实践</span></div>
+          <div><strong>48 场</strong><span>每年于四季举办的线下雅集</span></div>
+          <div><strong>3600+</strong><span>位长期参与的书友与茶友</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁书房场景：木案上摆着茶盏与青色香炉，窗外细雨落在竹叶上">
+        <figcaption>文趣雨阁·听雨书房实景，雨声与茶烟是空间里最稳定的两件陈设。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2>文趣雨阁的品牌缘起：从一间漏雨的小阁楼开始</h2>
+        <p>十二年前，文趣雨阁诞生于一座老城区的阁楼。每逢落雨，屋瓦便叮咚作响，主人索性在窗下摆一张矮案，煮水烹茶，与三两好友听雨谈书，久而久之，这间小阁楼成了城里最有名的“雨天去处”。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1546032996-6dfacbacbf3f?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁阁楼原址：木梁斜顶、旧窗与一张铺着素布的长案">
+          <div class="card-body">
+            <span class="tag">缘起</span>
+            <h3>一间阁楼与三十六次落雨</h3>
+            <p>最初的文趣雨阁没有招牌，只靠口耳相传。第一年落雨的三十六个日子，阁楼里先后来了七十多位客人。有人带一册旧书，有人带一枝腊梅，也有人只是坐下来，什么也不做。那种不加目的的相聚，后来成为文趣雨阁所有雅集的底色。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁工坊里，匠人正在为一件青瓷茶盏修坯">
+          <div class="card-body">
+            <span class="tag">手艺</span>
+            <h3>与七位匠人长期合作</h3>
+            <p>文趣雨阁不走批量生产的路子。我们与七位长期合作的手艺人共同开发器物：瓷器要经两次素烧，木器保留大半手工刨痕，织物则采用植物染。每一件出品都能追溯到具体的工坊与窑次，这份“知道它从哪里来”的踏实，是文人生活真正的质感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Collections</span>
+        <h2>文趣雨阁雅器系列：为书斋选一件经得起日常的物</h2>
+        <p>器物不是观赏品，它必须经得起每天的取用。以下系列均围绕“听雨、品茶、读书、焚香”四类场景开发，可用下方筛选与搜索快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <input type="text" id="searchInput" placeholder="搜索系列，如：茶席 / 香炉 / 瓷" aria-label="搜索雅器系列">
+          <button class="btn-small" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="filter-chips" role="group" aria-label="系列分类筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="tea" aria-pressed="false">茶席</button>
+          <button class="chip" data-filter="study" aria-pressed="false">书斋</button>
+          <button class="chip" data-filter="incense" aria-pressed="false">香事</button>
+          <button class="chip" data-filter="cloth" aria-pressed="false">织物</button>
+        </div>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">暂未找到匹配的系列，换个关键词试试，例如“柴窑”“灯”“染”。</p>
+
+      <div class="grid cols-3" id="seriesGrid">
+        <article class="card" data-cat="tea" data-keywords="茶席 茶盏 柴窑 瓷 听雨">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁听雨茶席套装：粗陶公道杯、两只青瓷茶盏与一块亚麻茶巾">
+          <div class="card-body">
+            <span class="tag">听雨茶席</span>
+            <h3>听雨茶席·素青八件</h3>
+            <p>以粗陶与青瓷相配，器型取宋人简练之意。壶嘴出水短促有力，杯壁薄而不烫手，最宜雨天俯身细啜。整套含壶承、公道、四盏与茶巾，收进一只藤编提篮即可带往山野。</p>
+            <div class="meta"><span>手作青瓷</span><span>八件套</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="128" aria-label="点赞听雨茶席">♥ 128</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="听雨茶席·素青八件">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-keywords="书斋 笔架 木 榉木 文房">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁书斋榉木笔架，五峰起伏的木质笔搁上横放一支竹杆毛笔">
+          <div class="card-body">
+            <span class="tag">书斋案头</span>
+            <h3>书斋五峰笔架</h3>
+            <p>选取存放三年以上的老榉木，手工凿出五道高低错落的搁笔弧面。木性稳定，不易开裂，久用之后包浆温润。案上有了它，提笔与放笔都成了一个小小的仪式。</p>
+            <div class="meta"><span>老榉木</span><span>手作木器</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="96" aria-label="点赞书斋五峰笔架">♥ 96</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="书斋五峰笔架">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="incense" data-keywords="香事 香炉 铜 线香 素面">
+          <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁素面铜香炉，炉中插一支线香，轻烟在暗色背景中袅起">
+          <div class="card-body">
+            <span class="tag">香事</span>
+            <h3>素面铜炉·一线烟</h3>
+            <p>炉身无纹，只在口沿打磨一道极细的亮边。铜质厚实，聚烟聚香，适合书房夜读时点一支沉水线香。炉盖随附一枚小铜铲，香灰可整为平整洁白的一片。</p>
+            <div class="meta"><span>黄铜锻打</span><span>含铜铲</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="141" aria-label="点赞素面铜炉">♥ 141</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="素面铜炉·一线烟">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloth" data-keywords="织物 亚麻 茶巾 桌旗 植物染">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁手纺亚麻桌旗，靛蓝与素白交替的条纹铺在木桌上">
+          <div class="card-body">
+            <span class="tag">织物</span>
+            <h3>靛蓝条纹茶旗</h3>
+            <p>选用手纺亚麻，以植物靛蓝反复浸染六次，形成深浅不一的条纹。布面略粗，吸水性好，用作茶桌桌旗或装书的手提袋布都合适，洗后自然起皱，愈用愈柔。</p>
+            <div class="meta"><span>手纺亚麻</span><span>植物染</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="73" aria-label="点赞靛蓝条纹茶旗">♥ 73</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="靛蓝条纹茶旗">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-keywords="灯 纸灯 书斋 夜读 竹骨">
+          <img src="https://images.unsplash.com/photo-1526951521990-620dc14c214b?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁竹骨纸灯，暖光透过宣纸灯罩，照亮桌上一本摊开的旧书">
+          <div class="card-body">
+            <span class="tag">书斋夜读</span>
+            <h3>竹骨宣纸夜读灯</h3>
+            <p>灯罩以竹篾为骨、宣纸为面，光线穿过纸纤维后变得柔和，不刺眼也不生硬阴影。可调三档亮度，最低一档只够照亮一册书，恰恰是把夜读收拢成一件事的温度。</p>
+            <div class="meta"><span>竹骨宣纸</span><span>三档调光</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="204" aria-label="点赞竹骨宣纸夜读灯">♥ 204</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="竹骨宣纸夜读灯">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea" data-keywords="壶 紫砂 茶 手拉 柴窑">
+          <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=70" alt="文趣雨阁柴窑紫砂小壶，壶身线条饱满，放在麻布上，旁边是一只小茶盏">
+          <div class="card-body">
+            <span class="tag">柴窑小壶</span>
+            <h3>柴窑扁腹小壶</h3>
+            <p>壶形扁圆，腹大而口小，利于茶叶舒展。窑火烧成的色泽深浅不一，每一把都有细微差异。容量约一百四十毫升，恰好够两人对坐，一泡一饮，不浪费一克好茶。</p>
+            <div class="meta"><span>柴窑烧制</span><span>140ml</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="187" aria-label="点赞柴窑扁腹小壶">♥ 187</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-share" type="button" data-title="柴窑扁腹小壶">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Seasons</span>
+        <h2>文趣雨阁四季雅集：跟着节气过日子</h2>
+        <p>雅集不是表演，而是一群人约定一个时间，共同完成一件慢事。文趣雨阁每年按二十四节气排定四十八场活动，规模控制在十二人以内，以保证每个人都能被听见。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>春分·听雨茶会</h3>
+          <p>春雨初落时，在文趣雨阁的廊下支起竹帘，泡一壶当季新茶，分席而坐，只听雨声与茶汤入盏的声音。到场者需携带一册自己正在读的书。</p>
+        </div>
+        <div class="step">
+          <h3>夏至·竹影香事</h3>
+          <p>夏夜暑气未散，我们在庭院布置竹影与石灯，教习合香与炭火埋香。沉水的凉意配上夜风，是一年中最能安神的两个小时。</p>
+        </div>
+        <div class="step">
+          <h3>秋分·书斋抄经</h3>
+          <p>秋光斜照入窗，文趣雨阁备好澄心堂纸与松烟墨，众人静坐抄写同一段古文。不求字好，只求笔尖与纸面摩擦时，心逐渐沉下来。</p>
+        </div>
+        <div class="step">
+          <h3>冬至·围炉煮水</h3>
+          <p>一年将尽，我们在炉边煮水、烤橘、听旧唱片。每人可讲一件今年最想记住的小事，讲完，众人以茶代酒，轻轻碰一次杯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>雨阁札记：一些关于慢生活的观察</h2>
+        <p>文趣雨阁的编辑团队每周整理读书、茶事与空间布置的心得，以下为近期篇目精选。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁书架一角，木格中竖放着线装书与陶罐，一束光落在书脊上">
+          <div class="card-body">
+            <span class="tag">书房</span>
+            <h3>书斋不必大，容得下一张案与一盏灯就好</h3>
+            <p>很多人以为文人空间需要整面书墙，其实真正被反复使用的，往往只是那半平方米的桌面。把灯放低一点，把常用书放在伸手可及之处，把杂物收进带盖的木箱，书斋的气味就出来了。文趣雨阁在为客户调整空间时，首先做的永远是减法：移走、归拢、留白。</p>
+            <div class="meta"><span>2026年11月</span><span>约 900 字</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="58" aria-label="点赞这篇书房札记">♥ 58</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁茶室雨天窗景，玻璃上雨水划过，窗台放一只白瓷杯与一本打开的书">
+          <div class="card-body">
+            <span class="tag">茶事</span>
+            <h3>雨天喝茶，水温要低一度</h3>
+            <p>雨天空气湿度高，壶身散热慢，同一款茶若按晴天的水温冲泡，容易出苦涩。文趣雨阁的建议是：水温比平日低一到两度，注水稍缓，出汤提前五秒。这样茶汤会更绵软，香气也更容易留在杯壁上。这个小细节，是许多老茶友在雅集上反复验证过的。</p>
+            <div class="meta"><span>2026年11月</span><span>约 700 字</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="86" aria-label="点赞这篇茶事札记">♥ 86</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490100700616-6f5d1a80e3fe?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁雅集现场，十二人围坐长桌，桌上摆着茶器与摊开的书册">
+          <div class="card-body">
+            <span class="tag">雅集</span>
+            <h3>十二人，是一个空间能承载的最大善意</h3>
+            <p>文趣雨阁把每场雅集的席位定在十二人以内，并非刻意制造稀缺。人一多，说话就会变成轮番表达；人一少，彼此才有余地沉默、停顿与认真倾听。我们试过十六人，也试过八人，最后发现十二是那个刚刚好的数字：足够热闹，也足够安静。</p>
+            <div class="meta"><span>2026年10月</span><span>约 800 字</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="112" aria-label="点赞这篇雅集札记">♥ 112</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="文趣雨阁空间改造后的一角，浅色墙面配木格栅，地上放一盆文竹与小几">
+          <div class="card-body">
+            <span class="tag">空间</span>
+            <h3>把阳台改成听雨读书角，只需三件器物</h3>
+            <p>一个旧木箱当案，一块亚麻布当垫，一盏竹骨纸灯照明，再加上一把能靠背的木椅，阳台就能变成文趣雨阁式的读书角。关键是位置要挨着窗，让雨声、风声、街面上偶尔的车声都成为背景音，而不是需要隔绝的噪音。</p>
+            <div class="meta"><span>2026年9月</span><span>约 650 字</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act act-like" type="button" data-count="64" aria-label="点赞这篇空间札记">♥ 64</button>
+            <button class="act act-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>文趣雨阁的一句话</h2>
+          <p>我们不做宏大的东方叙事，只希望在这个节奏过快的时间里，为每一位愿意停下来的人，保留一小块可以听雨、可以读书、可以什么也不做的地方。器物是入口，雅集是路径，最终要抵达的，是一种从容的日常。</p>
+        </div>
+        <blockquote>
+          「雨落无声处，人闲一盏茶。」
+          <cite>—— 文趣雨阁主人手记</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于文趣雨阁的常见问答</h2>
+        <p>以下问题整理自近期来访者的咨询，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">文趣雨阁的雅器适合日常使用吗？</button>
+          <div class="faq-a"><p>适合。文趣雨阁所有器物从设计阶段就以日常取用为前提，瓷器可进洗碗机，木器避免长时间浸水即可，铜炉用软布擦拭就能保持光泽。我们始终认为，好东西应该有被使用的权利。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何报名参加四季雅集？</button>
+          <div class="faq-a"><p>每场雅集前两周会在本页“预约到访”区域开放登记，填写姓名与联系方式后，会有工作人员与您确认席位。每个节气通常只开两场，每场上限十二人，名额按登记顺序排列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以为自己的家做文人空间布置吗？</button>
+          <div class="faq-a"><p>可以。文趣雨阁提供小范围的空间调整咨询，包括书房、茶室与阳台角落。我们先上门看光线、动线与现有家具，再给出可执行的减法建议，不主张推倒重来，尽量利用已有物件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手作器物会有色差和细微差异吗？</button>
+          <div class="faq-a"><p>会有，而且这是我们看重的部分。柴窑烧制的瓷器、手工刨制的木器、植物染的织物，都会因窑位、木纹与浸染次数产生差别。收货后如有明显瑕疵，可在七日内联系更换。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Visit</span>
+        <h2>预约到访文趣雨阁</h2>
+        <p>空间平日对预约访客开放，雨天照常营业——毕竟听雨是这里最正经的事。欢迎留下信息，我们会在两个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>到访信息</h3>
+          <ul>
+            <li><b>开放时间</b><span>周二至周日 10:00 – 18:00，周一闭阁整理</span></li>
+            <li><b>空间地址</b><span>青瓦巷文趣雨阁二层，沿巷口石阶而上</span></li>
+            <li><b>预约方式</b><span>右侧表单登记，或于雅集公告内直接选场</span></li>
+            <li><b>温馨提示</b><span>为保持空间安静，单次到访建议不超过四人</span></li>
+          </ul>
+          <p class="form-note" style="margin-top:1rem">文趣雨阁不设商品陈列货架，器物均在触手可及的案上，欢迎逐件拿起细看。</p>
+        </div>
+        <div class="contact-card">
+          <form id="visitForm" novalidate>
+            <div>
+              <label for="name">称呼</label>
+              <input type="text" id="name" name="name" placeholder="如何称呼您" required>
+            </div>
+            <div>
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" placeholder="用于接收确认信息" required>
+            </div>
+            <div>
+              <label for="topic">来访意向</label>
+              <select id="topic" name="topic">
+                <option>参观文趣雨阁空间</option>
+                <option>参加四季雅集</option>
+                <option>空间布置咨询</option>
+                <option>器物定制沟通</option>
+              </select>
+            </div>
+            <div>
+              <label for="msg">想说的话</label>
+              <textarea id="msg" name="msg" placeholder="例如：想了解春分茶会是否有余位"></textarea>
+            </div>
+            <button class="btn-small" type="submit">提交预约</button>
+            <p class="form-note" id="formNote">提交后我们会在两个工作日内回复，请留意邮箱。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>文趣雨阁</h3>
+        <p style="font-size:.9rem;color:#a8bcc5;max-width:34ch">以听雨、茶席、书斋与香事为线索的东方文人生活品牌，让日常多一分文趣与从容。</p>
+      </div>
+      <div>
+        <h3>空间导览</h3>
+        <a href="#about">品牌缘起</a>
+        <a href="#series">雅器系列</a>
+        <a href="#ritual">四季雅集</a>
+      </div>
+      <div>
+        <h3>内容与咨询</h3>
+        <a href="#notes">雨阁札记</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约到访</a>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <a href="#series">文人空间</a>
+        <a href="#ritual">雅集策划</a>
+        <a href="#series">听雨茶席</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 文趣雨阁 · 东方生活美学品牌</span>
+      <span>青瓦巷文趣雨阁 · 周二至周日 10:00–18:00</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享给朋友</h3>
+    <p id="modalText">已准备好分享提示，可将本页链接发给对文趣雨阁感兴趣的朋友。</p>
+    <button class="btn-small" id="modalCopy" type="button">复制本页链接</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'× 收起':'☰ 菜单';
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(text){
+    toast.textContent=text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 系列筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#seriesGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var keys=card.getAttribute('data-keywords')||'';
+      var text=(card.textContent||'').toLowerCase()+' '+keys.toLowerCase();
+      var okCat=(activeFilter==='all')||(cat===activeFilter);
+      var okKw=(kw==='')||(text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyHint.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act-like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var on=false;
+    btn.addEventListener('click',function(){
+      on=!on;
+      btn.setAttribute('data-on',on?'true':'false');
+      btn.textContent='♥ '+(on?base+1:base);
+      if(on)showToast('已点赞，感谢喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act-fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  }
+  document.querySelectorAll('.act-copy').forEach(function(btn){
+    btn.addEventListener('click',copyLink);
+  });
+
+  /* 分享弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var lastFocus=null;
+  document.querySelectorAll('.act-share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      lastFocus=btn;
+      var title=btn.getAttribute('data-title')||'文趣雨阁';
+      modalTitle.textContent='分享「'+title+'」';
+      modalText.textContent='把这篇内容发给同样喜欢文人空间的朋友吧。点击下方按钮即可复制本页链接。';
+      modalMask.classList.add('show');
+    });
+  });
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if(lastFocus)lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('modalCopy').addEventListener('click',function(){
+    copyLink();
+    closeModal();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 预约表单 */
+  var form=document.getElementById('visitForm');
+  var note=document.getElementById('formNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var email=document.getElementById('email').value.trim();
+    if(name.length<1){showToast('请填写称呼');document.getElementById('name').focus();return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('请填写有效邮箱');document.getElementById('email').focus();return;}
+    note.textContent='已收到「'+name+'」的预约登记，我们会通过 '+email+' 与您确认。';
+    note.style.color='#3f6142';
+    showToast('预约提交成功');
+    form.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"文趣雨阁",
+  "description":"文趣雨阁是专注东方文人空间与雅集生活的品牌，提供听雨茶席、书斋雅器、香道与节气雅集策划。",
+  "url":"https://www.wenquyuge.com/",
+  "keywords":["文趣雨阁","文人空间","雅集","东方生活美学","听雨茶席","书斋雅器"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"预约与咨询",
+    "availableLanguage":"zh-CN"
+  },
+  "makesOffer":[
+    {"@type":"Offer","name":"听雨茶席·素青八件"},
+    {"@type":"Offer","name":"书斋五峰笔架"},
+    {"@type":"Offer","name":"四季雅集活动"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"文趣雨阁",
+  "url":"https://www.wenquyuge.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wenquyuge.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
